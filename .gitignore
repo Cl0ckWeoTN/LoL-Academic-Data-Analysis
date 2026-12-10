@@ -1,0 +1,35 @@
+# ============================================================
+# .gitignore
+# Todo lo que aparezca aquí será IGNORADO por Git: no se podrá
+# añadir con "git add" ni subir a GitHub por accidente.
+# ============================================================
+
+# --- SECRETOS (lo más importante) ---
+# El archivo con tu API key real. NUNCA debe subirse.
+.env
+# Variantes habituales (.env.local, .env.prod...)
+.env.*
+# Excepción: la plantilla SIN claves reales sí se sube (el "!" niega la regla anterior)
+!.env.example
+
+# --- DATOS DESCARGADOS ---
+# Los JSON de partidas pesan mucho y se pueden volver a descargar.
+# GitHub no es un buen sitio para guardarlos.
+data/
+
+# --- Entorno virtual de Python ---
+.venv/
+venv/
+
+# --- Archivos generados por Python ---
+__pycache__/
+*.pyc
+
+# --- Notebooks e IDE ---
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
